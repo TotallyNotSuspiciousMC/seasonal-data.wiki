@@ -1,4 +1,4 @@
-Here you can find information relating to changes to recipes, loot tables, advancements, and world generation in Season 8 of Totally Not Suspicious (TNS).
+Here you can find information relating to changes to recipes, loot tables, advancements, and world generation in Season 9 of Totally Not Suspicious (TNS).
 
 # Resource Pack
 
