@@ -6,6 +6,10 @@ The resource pack can be downloaded from <https://github.com/TotallyNotSuspiciou
 
 [Disable Resource Pack download on login tutorial](https://github.com/TotallyNotSuspiciousMC/season-9/wiki/Disable-Resource-Pack)
 
+# Raid Farms
+
+The Bad Omen effect how has a 20-minute cool down after completing a Raid. During this time, if you acquire the Bad Omen effect it will be automatically cleared!
+
 # Data Changes
 
 [Recipes](https://github.com/TotallyNotSuspiciousMC/season-9/wiki/Recipes)
