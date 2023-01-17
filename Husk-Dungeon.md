@@ -1,6 +1,6 @@
 ## Spawning
 
-Husks now spawn in badlands type biomes.
+Husks now spawn in badlands, eroded badlands, and wooded badlands in addition to deserts.
 
 ## Husk Dungeon
 
