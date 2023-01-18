@@ -31,6 +31,7 @@ This documents some changes to game rules.
 * `mobExplosionDropDecay` is now set to `false`
 * `blockExplosionDropDecay` is now set to `false`
 * `playersSleepingPercentage` is now set to `30`
+* `doFireTick` is now `false`
 
 # Other Datapacks 
 
