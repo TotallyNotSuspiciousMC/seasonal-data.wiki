@@ -30,6 +30,7 @@ This documents some changes to game rules.
 * `snowAccumulationHeight` is now set to `3`
 * `mobExplosionDropDecay` is now set to `false`
 * `blockExplosionDropDecay` is now set to `false`
+* `playersSleepingPercentage` is now set to `30`
 
 # Other Datapacks 
 
