@@ -32,7 +32,7 @@ Make sure to select your account and you're good to go!
 
 Now that you're all signed in, it's time to install the mod pack itself.
 
-First, download the mod pack from the [releases tab here](https://github.com/TotallyNotSuspiciousMC/season-9/releases/tag/miniseason-1.0). You have a choice between a CurseForge-compatible version, with the file type `.zip`, and a Modrinth-compatible version, with the file type `.mrpack`. Pick whichever one suits you best, they should both be the same. Of course, if you are using another launcher such as CurseForge/Overwolf, you will have to use the CurseForge-compatible `.zip` modpack. 
+First, download the mod pack from the [releases tab here](https://github.com/TotallyNotSuspiciousMC/season-9/releases/tag/miniseason-3.0). You have a choice between a CurseForge-compatible version, with the file type `.zip`, and a Modrinth-compatible version, with the file type `.mrpack`. Pick whichever one suits you best, they should both be the same. Of course, if you are using another launcher such as CurseForge/Overwolf, you will have to use the CurseForge-compatible `.zip` mod pack, and if you're using the Modrinth launcher you will have to use `.mrpack`. Prism should work with both. 
 
 Once you have that downloaded, go to the **Instances** tab in ATLauncher. 
 
