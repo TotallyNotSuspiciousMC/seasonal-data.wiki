@@ -35,7 +35,7 @@ This documents some changes to game rules.
 
 # Carpet Rules
 
-Husks now spawn in Desert Templates using Carpet.
+Husks now spawn in Desert Templates.
 
 Creeper explosions do not break blocks (but they still damage entities).
 
