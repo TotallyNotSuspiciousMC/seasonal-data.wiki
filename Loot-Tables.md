@@ -1,9 +1,5 @@
 These loot tables have been modified from their vanilla versions for Season 8 of TNS.
 
-# Chests
-
-* Chests in husk dungeons generate with sand in them, in addition to standard dungeon loot.
-
 # Gameplay
 
 * All black cats always gift their owner 1 phantom membrane in the morning. Other cat variants are unaffected.
