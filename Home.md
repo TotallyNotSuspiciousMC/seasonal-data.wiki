@@ -39,7 +39,7 @@ This documents some changes to game rules.
 
 Here are the other packs we will be using this season:
 
-Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#CPxruB 
+Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#ZJEzJ7
 
 Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#z3p1SU 
 
