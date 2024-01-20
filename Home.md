@@ -1,5 +1,9 @@
 Here you can find information relating to changes to recipes, loot tables, advancements, and world generation in Season 9 of Totally Not Suspicious (TNS).
 
+# View and simulation distances
+
+The server render distance is `14`, and the simulation distance is `6`. 
+
 # Resource Pack
 
 The resource pack can be downloaded from <https://github.com/TotallyNotSuspiciousMC/seasonal-data/releases/tag/resources-11.0.0>
