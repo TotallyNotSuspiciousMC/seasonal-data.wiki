@@ -45,7 +45,7 @@ Creeper explosions do not break blocks (but they still damage entities).
 
 # Optimization Mods
 
-We use the following mods for optimization. If you experience a problem with a redstone build, for reference:
+We use the following mods for optimization. If you experience a problem with a redstone build, one of these could be the culprit if it works in vanilla.
 
 * [Spark](https://modrinth.com/mod/spark)
 * [Lithium](https://modrinth.com/mod/lithium)
