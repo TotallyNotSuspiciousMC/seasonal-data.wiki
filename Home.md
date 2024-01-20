@@ -35,13 +35,26 @@ This documents some changes to game rules.
 * `doFireTick` is now `false`
 * `spawnRadius` is now `0`
 
+# Optimization Mods
+
+We use the following mods for optimization. If you experience a problem with a redstone build, for reference:
+
+* [Spark](https://modrinth.com/mod/spark)
+* [Lithium](https://modrinth.com/mod/lithium)
+* [FerriteCore](https://modrinth.com/mod/ferrite-core)
+* [Krypton](https://modrinth.com/mod/krypton)
+* [ModernFix](https://modrinth.com/mod/modernfix)
+* [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix)
+* [Chunky](https://modrinth.com/plugin/chunky)
+* [Maps of the Unknown](https://modrinth.com/mod/bettermaps)
+
 # Other Datapacks 
 
 Here are the other packs we will be using this season:
 
 Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#ZJEzJ7
 
-Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#z3p1SU 
+Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#5TLxAZ
 
 Armor Statues: https://www.curseforge.com/minecraft/customization/armor-statues-datapack
 
