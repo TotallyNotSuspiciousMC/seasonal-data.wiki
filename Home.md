@@ -20,8 +20,6 @@ The Bad Omen effect how has a 20-minute cool down after completing a Raid. Durin
 
 # World Generation 
 
-Husks now spawn in Desert Templates using Carpet.
-
 We use Geophilic to add a few nice little features to various biomes.
 
 # Game Rules
@@ -47,6 +45,12 @@ We use the following mods for optimization. If you experience a problem with a r
 * [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix)
 * [Chunky](https://modrinth.com/plugin/chunky)
 * [Maps of the Unknown](https://modrinth.com/mod/bettermaps)
+
+# Carpet Rules
+
+Husks now spawn in Desert Templates using Carpet.
+
+Creeper explosions do not break blocks (but they still damage entities).
 
 # Other Datapacks 
 
