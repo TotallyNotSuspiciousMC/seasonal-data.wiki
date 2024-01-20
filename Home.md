@@ -37,8 +37,10 @@ This documents some changes to game rules.
 
 Here are the other packs we will be using this season:
 
-Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#Kffq6b
+Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#CPxruB 
 
-Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#mtKmrb
+Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#z3p1SU 
 
 Armor Statues: https://www.curseforge.com/minecraft/customization/armor-statues-datapack
+
+Geophilic: https://modrinth.com/datapack/geophilic/version/wU4A1GgO
