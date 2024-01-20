@@ -20,14 +20,13 @@ The Bad Omen effect how has a 20-minute cool down after completing a Raid. Durin
 
 # World Generation 
 
-[Husk Dungeons](https://github.com/TotallyNotSuspiciousMC/season-9/wiki/Husk-Dungeon)
+Husks now spawn in Desert Templates using Carpet.
 
 # Game Rules
 
 This documents some changes to game rules.
 
 * `doInsomnia` is now set to `false`
-* `snowAccumulationHeight` is now set to `3`
 * `mobExplosionDropDecay` is now set to `false`
 * `blockExplosionDropDecay` is now set to `false`
 * `playersSleepingPercentage` is now set to `30`
