@@ -45,4 +45,4 @@ Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#z3p1SU
 
 Armor Statues: https://www.curseforge.com/minecraft/customization/armor-statues-datapack
 
-Geophilic: https://modrinth.com/datapack/geophilic/version/wU4A1GgO
+Geophilic: https://modrinth.com/datapack/geophilic
