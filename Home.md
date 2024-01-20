@@ -2,7 +2,7 @@ Here you can find information relating to changes to recipes, loot tables, advan
 
 # View and simulation distances
 
-The server render distance is `14`, and the simulation distance is `6`. 
+The server render distance is `15`, and the simulation distance is `6`. 
 
 # Resource Pack
 
