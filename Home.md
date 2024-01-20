@@ -2,7 +2,7 @@ Here you can find information relating to changes to recipes, loot tables, advan
 
 # Resource Pack
 
-The resource pack can be downloaded from <https://github.com/TotallyNotSuspiciousMC/season-9/releases/tag/resources-9.1.0>
+The resource pack can be downloaded from <https://github.com/TotallyNotSuspiciousMC/seasonal-data/releases/tag/resources-11.0.0>
 
 [Disable Resource Pack download on login tutorial](https://github.com/TotallyNotSuspiciousMC/season-9/wiki/Disable-Resource-Pack)
 
