@@ -22,6 +22,8 @@ The Bad Omen effect how has a 20-minute cool down after completing a Raid. Durin
 
 Husks now spawn in Desert Templates using Carpet.
 
+We use Geophilic to add a few nice little features to various biomes.
+
 # Game Rules
 
 This documents some changes to game rules.
