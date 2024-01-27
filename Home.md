@@ -33,7 +33,7 @@ This documents some changes to game rules.
 * `doInsomnia` is now set to `false`
 * `mobExplosionDropDecay` is now set to `false`
 * `blockExplosionDropDecay` is now set to `false`
-* `playersSleepingPercentage` is now set to `30`
+* `playersSleepingPercentage` is now set to `25`
 * `doFireTick` is now `false`
 * `spawnRadius` is now `0`
 
