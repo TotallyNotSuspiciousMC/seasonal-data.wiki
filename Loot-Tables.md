@@ -3,6 +3,7 @@ These loot tables have been modified from their vanilla versions for Season 8 of
 # Gameplay
 
 * All black cats always gift their owner 1 phantom membrane in the morning. Other cat variants are unaffected.
+* Piglins now barter Gold Nuggets instead of Iron Nuggets.
 
 # Entities
 
