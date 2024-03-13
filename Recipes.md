@@ -35,9 +35,15 @@ When crafted in a crafting table, all stairs now yield 6 stairs instead of 4.
 
 ### More Trapdoors
 
-All wooden trapdoor recipes now give 6 trapdoors instead of 2.
+All wooden and copper trapdoor recipes now give 6 trapdoors instead of 2.
 
 ![](https://i.gyazo.com/425e86a0778fc940150f4171310d8aff.png)
+
+### Cut Copper Doors
+
+All copper doors are crafted from Cut Copper 
+
+![](https://i.gyazo.com/cec3db66757392fc69891bc2f6a69766.png)
 
 ### Obsidian
 
