@@ -10,6 +10,10 @@ The resource pack can be downloaded from <https://github.com/TotallyNotSuspiciou
 
 [Disable Resource Pack download on login tutorial](https://github.com/TotallyNotSuspiciousMC/season-9/wiki/Disable-Resource-Pack)
 
+# Update 1.21
+
+We have enabled the Update 1.21 experimental features that are a part of 1.20.4, except for Trial Chambers, using this datapack: https://modrinth.com/datapack/no-trial-chambers
+
 # Raid Farms
 
 The Bad Omen effect how has a 20-minute cool down after completing a Raid. During this time, if you acquire the Bad Omen effect it will be automatically cleared!
@@ -60,6 +64,8 @@ We use the following mods for optimization. If you experience a problem with a r
 
 Here are the other packs we will be using this season:
 
+Update 1.21 without Trial Chambers: https://modrinth.com/datapack/no-trial-chambers/versions
+
 Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#ZJEzJ7
 
 Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#5TLxAZ
@@ -67,5 +73,3 @@ Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#5TLxAZ
 Armor Statues: https://www.curseforge.com/minecraft/customization/armor-statues-datapack
 
 Geophilic: https://modrinth.com/datapack/geophilic
-
-Update 1.21 without Trial Chambers: https://modrinth.com/datapack/no-trial-chambers/versions
