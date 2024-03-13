@@ -67,3 +67,5 @@ Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#5TLxAZ
 Armor Statues: https://www.curseforge.com/minecraft/customization/armor-statues-datapack
 
 Geophilic: https://modrinth.com/datapack/geophilic
+
+Update 1.21 without Trial Chambers: https://modrinth.com/datapack/no-trial-chambers/versions
