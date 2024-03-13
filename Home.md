@@ -64,7 +64,7 @@ We use the following mods for optimization. If you experience a problem with a r
 
 Here are the other packs we will be using this season:
 
-Update 1.21 without Trial Chambers: https://modrinth.com/datapack/no-trial-chambers/versions
+Update 1.21 without Trial Chambers: https://modrinth.com/datapack/no-trial-chambers
 
 Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#ZJEzJ7
 
