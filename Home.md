@@ -40,6 +40,7 @@ This documents some changes to game rules.
 * `playersSleepingPercentage` is now set to `25`
 * `doFireTick` is now `false`
 * `spawnRadius` is now `0`
+* `spawnChunkRadius` is `2` (the default, but changed from 1.20)
 
 # Carpet Rules
 
