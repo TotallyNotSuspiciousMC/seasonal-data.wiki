@@ -66,9 +66,9 @@ Here are the other packs we will be using this season:
 
 Update 1.21 without Trial Chambers: https://modrinth.com/datapack/no-trial-chambers
 
-Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#ZJEzJ7
+Vanilla Tweaks [Datapacks]: https://vanillatweaks.net/share#38INAU
 
-Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#5TLxAZ
+Vanilla Tweaks [Crafting]: https://vanillatweaks.net/share#7DTqwf
 
 Armor Statues: https://www.curseforge.com/minecraft/customization/armor-statues-datapack
 
