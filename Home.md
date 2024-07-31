@@ -12,7 +12,7 @@ The resource pack can be downloaded from <https://github.com/TotallyNotSuspiciou
 
 # Raid Farms
 
-The Bad Omen effect how has a 20-minute cool down after completing a Raid. During this time, if you acquire the Bad Omen effect it will be automatically cleared!
+Raid farms are currently disabled and not allowed. Pillagers do not drop Ominous Bottles on death.
 
 # Data Changes
 
